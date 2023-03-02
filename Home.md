@@ -1,5 +1,3 @@
 2023.03.02 기획서
 
-![업로드1](https://user-images.githubusercontent.com/84797433/222349364-f38a445a-4d9a-4699-a7c4-4302ff89c31c.png)
-
-
+![업로드2](https://user-images.githubusercontent.com/84797433/222349748-ded6a865-6829-43a6-93f6-777621485d72.png)
